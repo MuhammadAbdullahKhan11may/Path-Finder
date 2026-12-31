@@ -6,7 +6,7 @@
 window.PF = window.PF || {};
 
 PF.config = {
-  BASE_URL: 'http://localhost:3000/api',
+  BASE_URL: 'https://path-finder-backend-aakj.onrender.com/api',
   USE_MOCK: true, // Set to false once the backend is ready.
   TIMEOUT_MS: 15000,
   AI_TIMEOUT_MS: 200000, // The backend may need up to 180 seconds for a report.
