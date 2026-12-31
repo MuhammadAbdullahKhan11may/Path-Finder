@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI Assistant | Path Finder</title>
+  <meta name="description" content="Ask questions about your recommended careers, degrees and skills.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=20261231c">
+  <link rel="stylesheet" href="css/dashboard.css?v=20261231c">
+  <link rel="stylesheet" href="css/responsive.css?v=20261231c">
+</head>
+<body class="app" data-page="assistant">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <aside class="sidebar" id="sidebar" data-sidebar></aside>
+  <div class="scrim" data-scrim></div>
+  <div class="app-main">
+    <header class="topbar">
+      <button class="icon-btn menu-btn" type="button" data-sidebar-toggle aria-controls="sidebar" aria-expanded="false" aria-label="Open menu"><i data-lucide="menu"></i></button>
+      <p>AI Assistant</p>
+    </header>
+    <main id="main" class="chat">
+      <h1 class="sr-only">AI Assistant</h1>
+      <p class="chat-mode" id="chat-mode" hidden><i data-lucide="flask-conical" aria-hidden="true"></i><span>Demo mode: replies are prepared examples, not from an AI model.</span></p>
+      <div class="messages" id="messages" role="log" aria-live="polite" tabindex="0" aria-label="Conversation"></div>
+      <div class="composer">
+        <div class="suggestions" id="suggestions" aria-label="Suggested questions"></div>
+        <form id="chat-form" method="post">
+          <label class="sr-only" for="chat-input">Your message</label>
+          <textarea id="chat-input" rows="1" maxlength="1000" placeholder="Type your question"></textarea>
+          <button class="btn btn-primary" type="submit" id="send-btn" disabled aria-label="Send message"><i data-lucide="send" aria-hidden="true"></i></button>
+        </form>
+        <p class="hint">Confirm admission rules, fees and deadlines with official sources.</p>
+      </div>
+    </main>
+  </div>
+
+  <script src="js/vendor/lucide.min.js?v=20261231c"></script>
+  <script src="js/api.js?v=20261231c"></script>
+  <script src="js/mock.js?v=20261231c"></script>
+  <script src="js/main.js?v=20261231c"></script>
+  <script src="js/assistant.js?v=20261231c"></script>
+</body>
+</html>

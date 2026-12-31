@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 210"><g fill="#8FC7B0">
+<!-- Minar-e-Pakistan -->
+<path d="M20 210v-7h100v7zM30 203v-6h80v6zM38 197q18-9 21-32h22q3 23 21 32z"/><path d="M59 165l5-103h12l5 103z"/><path d="M55 163h30v4H55zM58 126h24v4H58zM59 94h22v4H59zM57 58h26v5H57zM63 46h14v12H63zM62 46q0-10 8-17q8 7 8 17zM69 14h2v17h-2z"/>
+<!-- Faisal Mosque -->
+<path d="M208 210q34-26 62-76q28 50 62 76z"/><path d="M191 210V104l3-20l3 20v106zM215 210V112l2.5-17l2.5 17v98zM320 210V112l2.5-17l2.5 17v98zM343 210V104l3-20l3 20v106zM189 120h10v3h-10zM341 120h10v3h-10zM213 126h9v3h-9zM318 126h9v3h-9z"/>
+<!-- Badshahi Mosque -->
+<path d="M432 210v-36h50v-22h56v22h50v36z"/><path d="M490 152c-15-17-2-35 20-49c22 14 35 32 20 49zM509 90h2v15h-2zM446 174c-9-12-1-24 14-34c15 10 23 22 14 34zM459 131h2v11h-2zM546 174c-9-12-1-24 14-34c15 10 23 22 14 34zM559 131h2v11h-2z"/>
+<path d="M414 210l2-104h12l2 104zM590 210l2-104h12l2 104zM411 102h22v5h-22zM587 102h22v5h-22zM416 90h12v12h-12zM592 90h12v12h-12zM415 90q0-8 7-14q7 6 7 14zM591 90q0-8 7-14q7 6 7 14zM421 66h2v12h-2zM597 66h2v12h-2zM413 146h18v4h-18zM589 146h18v4h-18z"/>
+<!-- Trees -->
+<path d="M149 210v-14h4v14zM170 210v-10h4v10zM378 210v-12h4v12zM651 210v-16h4v16zM676 210v-10h4v10z"/><circle cx="151" cy="186" r="14"/><circle cx="139" cy="193" r="9"/><circle cx="163" cy="193" r="9"/><circle cx="174" cy="197" r="8"/><circle cx="380" cy="190" r="12"/><circle cx="369" cy="196" r="8"/><circle cx="391" cy="196" r="8"/><circle cx="653" cy="184" r="16"/><circle cx="639" cy="192" r="10"/><circle cx="667" cy="192" r="10"/><circle cx="679" cy="198" r="8"/></g>
+<g fill="#E4F3EA"><path d="M270 134l-19 76h8zM270 134l19 76h-8zM270 158l-7 52h14z"/><path d="M498 210v-29q0-9 12-18q12 9 12 18v29z"/><path d="M439 210v-17q0-5 6-10q6 5 6 10v17zM459 210v-17q0-5 6-10q6 5 6 10v17zM549 210v-17q0-5 6-10q6 5 6 10v17zM569 210v-17q0-5 6-10q6 5 6 10v17z"/><path d="M66 160l2-60h1l-1 60zM74 160l-2-60h-1l1 60z"/></g></svg>

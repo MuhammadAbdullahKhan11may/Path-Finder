@@ -1,0 +1,9 @@
+# Secrets and local data never belong in the repository.
+.env
+.env.*
+!.env.example
+*.dump
+node_modules/
+dist/
+__pycache__/
+*.log

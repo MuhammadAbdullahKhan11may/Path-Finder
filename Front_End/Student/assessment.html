@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Assessment | Path Finder</title>
+  <meta name="description" content="A four-step assessment of your academic background, interests, skills and goals.">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css?v=20261231c">
+  <link rel="stylesheet" href="css/assessment.css?v=20261231c">
+  <link rel="stylesheet" href="css/responsive.css?v=20261231c">
+</head>
+<body class="assessment-page">
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html"><svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" d="M20 5.6A11 11 0 0 0 6 21M12 26.4A11 11 0 0 0 26 11"/><path fill="currentColor" d="M4 28L13.5 13.5L18.5 18.5z"/><path d="M28 4L18.5 18.5L13.5 13.5z"/></svg><span>Path <em>Finder</em></span></a>
+      <p class="save-status" id="save-status" role="status"></p>
+      <a class="btn btn-ghost btn-sm" href="dashboard.html">Exit</a>
+    </div>
+  </header>
+
+  <main id="main" class="assessment">
+    <form id="assessment-form" method="post" autocomplete="off" novalidate>
+      <ol class="progress" id="progress" aria-label="Assessment progress">
+        <li><span>1</span>Academics</li><li><span>2</span>Interests</li><li><span>3</span>Skills</li><li><span>4</span>Goals</li>
+      </ol>
+      <p class="step-count" id="step-count"></p>
+
+      <section class="step" data-step="0">
+        <h1 tabindex="-1">Your academic background</h1>
+        <p class="step-intro">Use your most recent results. An estimate is fine.</p>
+        <div class="field" data-field="fullName"><label for="fullName">Full name</label><input id="fullName" name="fullName" autocomplete="name" maxlength="80"><p class="error" id="fullName-error"></p></div>
+        <div class="field-row">
+          <div class="field" data-field="educationLevel"><label for="educationLevel">Education level</label><select id="educationLevel" name="educationLevel"></select><p class="error" id="educationLevel-error"></p></div>
+          <div class="field" data-field="stream"><label for="stream">Academic stream</label><select id="stream" name="stream"></select><p class="error" id="stream-error"></p></div>
+        </div>
+        <fieldset data-field="subjects"><legend>Subjects you study</legend><div class="chips" id="subjects"></div><p class="error" id="subjects-error"></p></fieldset>
+        <div class="field" data-field="otherSubjects"><label for="otherSubjects">Other subjects <span class="optional">(optional, separate with commas)</span></label><input id="otherSubjects" name="otherSubjects" maxlength="150"></div>
+        <div class="field-row">
+          <div class="field"><label for="gradeType">Result type</label><select id="gradeType" name="gradeType"><option value="percentage">Percentage</option><option value="grade">Letter grade</option><option value="cgpa">CGPA (out of 4)</option></select></div>
+          <div class="field" data-field="gradeValue"><label for="gradeValue">Your result</label><input id="gradeValue" name="gradeValue" autocomplete="off" maxlength="6"><p class="error" id="gradeValue-error"></p></div>
+        </div>
+      </section>
+
+      <section class="step" data-step="1" hidden>
+        <h1 tabindex="-1">What interests you?</h1>
+        <p class="step-intro">Choose every area you enjoy or want to know more about.</p>
+        <fieldset data-field="interests"><legend class="sr-only">Interests</legend><div class="choice-grid" id="interests"></div><p class="error" id="interests-error"></p></fieldset>
+        <div class="field" data-field="otherInterest" id="other-interest" hidden><label for="otherInterest">Tell us your other interests</label><input id="otherInterest" name="otherInterest" maxlength="120"><p class="error" id="otherInterest-error"></p></div>
+      </section>
+
+      <section class="step" data-step="2" hidden>
+        <h1 tabindex="-1">How strong are these skills today?</h1>
+        <p class="step-intro">Be honest. Lower ratings help us suggest what to learn first.</p>
+        <div data-field="skills"><p class="error" id="skills-error"></p><div class="skill-grid" id="skills"></div></div>
+      </section>
+
+      <section class="step" data-step="3" hidden>
+        <h1 tabindex="-1">Where do you want to go?</h1>
+        <p class="step-intro">Last step. You can change these answers later.</p>
+        <fieldset data-field="careerAreas"><legend>Career areas you prefer <span class="optional">(up to 3)</span></legend><div class="chips" id="careerAreas"></div><p class="error" id="careerAreas-error"></p></fieldset>
+        <div class="field" data-field="studyPreference"><label for="studyPreference">How would you like to study?</label><select id="studyPreference" name="studyPreference"></select><p class="error" id="studyPreference-error"></p></div>
+        <div class="field-row">
+          <div class="field" data-field="budget"><label for="budget">Budget per year</label><select id="budget" name="budget"></select><p class="error" id="budget-error"></p></div>
+          <div class="field" data-field="location"><label for="location">Preferred study location</label><select id="location" name="location"></select><p class="error" id="location-error"></p></div>
+        </div>
+        <div class="field" data-field="ambitions"><label for="ambitions">Your future ambitions <span class="optional">(optional)</span></label><textarea id="ambitions" name="ambitions" rows="3" maxlength="500" placeholder="For example: I want to start my own company"></textarea></div>
+      </section>
+
+      <div class="step-actions">
+        <button class="btn btn-ghost" type="button" id="prev-btn"><i data-lucide="arrow-left" aria-hidden="true"></i> Previous</button>
+        <button class="btn btn-primary" type="submit" id="next-btn" disabled>Next</button>
+      </div>
+    </form>
+
+    <section class="card wait" id="processing" hidden>
+      <h1 tabindex="-1">Creating your career report</h1>
+      <ol class="stops" data-stops></ol>
+      <div class="wait-now">
+        <p id="processing-text" role="status"></p>
+        <p class="muted" id="processing-clock" hidden><span aria-hidden="true"><strong id="processing-time">0:00</strong> so far. </span><span data-live-only>Most reports take 30 to 90 seconds. Please keep this page open.</span></p>
+      </div>
+      <h2>While you wait</h2>
+      <ul class="bullets muted">
+        <li>Think of one person who does a job you are curious about, and what you would ask them.</li>
+        <li>Your report is a starting point. Talk it over with a parent, teacher or counsellor.</li>
+        <li>You can ask the assistant about anything in it afterwards.</li>
+      </ul>
+    </section>
+
+    <section class="card wait" id="submit-error" role="alert" hidden>
+      <h1 id="submit-error-title">Your report is not ready yet</h1>
+      <ol class="stops" data-stops></ol>
+      <div class="wait-now wait-failed">
+        <p id="submit-error-text"></p>
+        <p class="muted" id="submit-error-saved"></p>
+      </div>
+      <div class="actions"><button class="btn btn-primary" type="button" id="retry-btn">Try again</button><button class="btn btn-ghost" type="button" id="edit-btn">Back to my answers</button></div>
+    </section>
+
+    <section class="state" id="confirmation" hidden>
+      <i data-lucide="circle-check-big" aria-hidden="true"></i>
+      <h1 tabindex="-1">Your report is ready</h1>
+      <p id="confirmation-text"></p>
+      <div class="actions"><a class="btn btn-primary" href="recommendations.html">View my recommendations</a><a class="btn btn-ghost" href="dashboard.html">Go to dashboard</a></div>
+    </section>
+  </main>
+  <div class="horizon" aria-hidden="true"></div>
+
+  <script src="js/vendor/lucide.min.js?v=20261231c"></script>
+  <script src="js/api.js?v=20261231c"></script>
+  <script src="js/mock.js?v=20261231c"></script>
+  <script src="js/main.js?v=20261231c"></script>
+  <script src="js/assessment.js?v=20261231c"></script>
+</body>
+</html>
